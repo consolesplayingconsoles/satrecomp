@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **Launcher: messages from the developer**: news about the port (online play being down, say) in a strip like the new
+  version's, with Dismiss until the launcher is next opened, or for good with "Do not show again". Read from GitHub when
+  the launcher opens, with the update check, and switched off with it.
 - **Full screen as** (the launcher's Display page, recomp-common's `borderless.h`): Full screen, or a Borderless window as
   large as the screen (for NVIDIA RTX HDR, overlays and recorders). The launcher's Full screen, F11 and Alt+Enter go to
   whichever is chosen; not with CRT output, which takes the screen over.
