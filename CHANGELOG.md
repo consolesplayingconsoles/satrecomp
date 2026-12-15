@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **Save states from a gamepad button, and what each slot holds**: the launcher's Controllers page has rows for Save state,
+  Load state, the slot before and the slot after (empty until you give them keys or buttons; F5, F9, F6 and F7 still work).
+  Changing slot says what it holds ("Slot 3: Dec 15 20:41"); after a save the menu shows when and a small picture of the
+  screen with Save state, Load state and Slot. Also from recomp-common: the right face button confirms.
 - **Quit to launcher, one key or button**: the launcher's Controllers page has a new row for it, empty until you give it
   one. Pressed, the game quits at once and the launcher is back, as the menu's Quit game does.
 - **The mouse pointer hides while it is still**: two seconds after it last moved, in the game; it comes back as soon as
