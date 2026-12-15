@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- **Online play with rollback** (docs/FEATURES.md#online-play): two players, each on their own computer, host and join
+  from the launcher's Online page (a match's code, the lobby, an invitation or an address), as in cps2recomp. Both
+  games start from the beginning with the host's saves and match settings; the router is asked for a forward, and a
+  relay is the last resort. A game offers it by naming its own service in game.cfg (`online_service`).
+  `make check-online` checks the rollback against a straight run.
 - **Save states from a gamepad button, and what each slot holds**: the launcher's Controllers page has rows for Save state,
   Load state, the slot before and the slot after (empty until you give them keys or buttons; F5, F9, F6 and F7 still work).
   Changing slot says what it holds ("Slot 3: Dec 15 20:41"); after a save the menu shows when and a small picture of the
