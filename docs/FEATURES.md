@@ -127,7 +127,7 @@ Checks:
   movie run alone. Through the service by a match's code: the same.
 
 Cost: a frame run again takes about a third of a frame shown (Fighters Megamix on the GPU: 1.3 ms against 4 ms on an
-Apple silicon Mac), with about 4 ms more for each rollback's state put back.
+Apple silicon Mac), with about 3 ms more for each rollback (the state put back, and the frames kept).
 
 ## For practice: the reset point, pausing, speed
 
