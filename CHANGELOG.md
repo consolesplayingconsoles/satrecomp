@@ -161,6 +161,12 @@
 - Fixed: the launcher took `.chd`, `.ccd` and `.mds` images, which the port cannot read (it reads a
   `.cue` with its `.bin` files, or an `.iso`); it now says so and asks for one of those.
 
+### Fixed
+
+- **A black window with a shader on, once the picture or the menu grew past a size**, on PCs whose graphics driver
+  forces antialiasing (an override in the NVIDIA control panel): the picture is now drawn to the window, never copied,
+  which such a window refuses at any size but its own.
+
 ## 0.2.0 (2026-10-13)
 
 - recomp-common 0.4.0: the launcher works with a gamepad, or the arrow keys, alone, and has a
